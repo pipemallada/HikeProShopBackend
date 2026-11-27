@@ -8,6 +8,17 @@ Desarrollado por **Luis Felipe Mallada** — DSY1104 Desarrollo Fullstack II, Ev
 - Frontend: https://github.com/pipemallada/HikeProShop
 - Swagger (local): http://localhost:8080/swagger-ui.html
 
+### Documentos de la entrega
+
+| Documento | Archivo |
+| --- | --- |
+| Documentación de APIs | [docs/Documentacion_APIs_HikeShop.xlsx](docs/Documentacion_APIs_HikeShop.xlsx) |
+| Documento de APIs e Integración (con capturas) | [docs/Documento_APIs_Integracion_HikeShop.docx](docs/Documento_APIs_Integracion_HikeShop.docx) |
+| Colección Postman | [postman/HikeShop.postman_collection.json](postman/HikeShop.postman_collection.json) |
+| Respaldo de la base de datos | [database/hikeshop.sql](database/hikeshop.sql) |
+| Guía de despliegue en AWS EC2 | [DESPLIEGUE.md](DESPLIEGUE.md) |
+| ERS y manual de usuario | En el repositorio del frontend, carpeta `docs/` |
+
 ## Tecnologías
 
 | Uso | Herramienta |
@@ -41,6 +52,7 @@ src/main/resources/
   application.properties   configuración (lee variables de entorno)
   datos-iniciales.json     catálogo con el que parte la tienda
 database/hikeshop.sql      respaldo de la base de datos (estructura + datos)
+docs/                      documentación de APIs (xlsx) y documento de integración (docx)
 postman/                   colección Postman con todos los endpoints
 ```
 
