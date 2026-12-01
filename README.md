@@ -7,6 +7,8 @@ Desarrollado por **Luis Felipe Mallada** — DSY1104 Desarrollo Fullstack II, Ev
 
 - Frontend: https://github.com/pipemallada/HikeProShop
 - Swagger (local): http://localhost:8080/swagger-ui.html
+- **API publicada (AWS EC2):** http://54.156.24.65:8080/api/v1 · Swagger: http://54.156.24.65:8080/swagger-ui.html
+- **Tienda publicada:** http://54.156.24.65
 
 ### Documentos de la entrega
 
